@@ -672,11 +672,41 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
 
     <div class="map-card" id="visit-map">
       <a class="map-visual" href="https://www.google.com/maps/dir/?api=1&destination=505+Hwy+7+Unit+B60,+Thornhill,+ON+L3T+7T1" target="_blank" rel="noopener" aria-label="Open directions to KHUTTZZ x OutKasts Barbershop in Google Maps">
+        <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="mapTitle" style="width:100%;height:100%;display:block;">
+          <title id="mapTitle">Map showing KHUTTZZ x OutKasts Barbershop location near Highway 7, Thornhill, ON</title>
+          <rect width="640" height="400" fill="#F2F0EC"/>
+          <g stroke="#E2DFDA" stroke-width="1">
+            <line x1="0" y1="100" x2="640" y2="100"/>
+            <line x1="0" y1="240" x2="640" y2="240"/>
+            <line x1="0" y1="320" x2="640" y2="320"/>
+            <line x1="150" y1="0" x2="150" y2="400"/>
+            <line x1="470" y1="0" x2="470" y2="400"/>
+          </g>
+          <g stroke="#DAD6CF" stroke-width="1.4">
+            <line x1="60" y1="0" x2="60" y2="400"/>
+            <line x1="330" y1="0" x2="330" y2="400"/>
+            <line x1="0" y1="330" x2="640" y2="330"/>
+          </g>
+          <!-- Highway 7 -->
+          <rect x="0" y="165" width="640" height="38" fill="#141414"/>
+          <text x="320" y="189" text-anchor="middle" fill="#fff" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="3">HIGHWAY 7</text>
+          <!-- plaza block -->
+          <rect x="230" y="210" width="180" height="90" fill="#fff" stroke="#DAD6CF" stroke-width="1.5" rx="2"/>
+          <text x="320" y="260" text-anchor="middle" fill="#141414" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">COMMERCE</text>
+          <text x="320" y="276" text-anchor="middle" fill="#141414" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">GATE</text>
+          <!-- pin -->
+          <circle cx="320" cy="203" r="11" fill="#E22C39"/>
+          <circle cx="320" cy="203" r="19" fill="none" stroke="#E22C39" stroke-width="1.5" opacity="0.45"/>
+          <circle cx="320" cy="203" r="4" fill="#fff"/>
+          <text x="320" y="140" text-anchor="middle" fill="#6E6A66" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5">505 HWY 7, UNIT B60</text>
+        </svg>
         <img
-          src="https://staticmap.openstreetmap.de/staticmap.php?center=43.842681,-79.386991&zoom=16&size=640x400&maptype=mapnik&markers=43.842681,-79.386991,red-pushpin"
-          alt="Map showing KHUTTZZ x OutKasts Barbershop at 505 Hwy 7 Unit B60, Thornhill, ON, inside the Commerce Gate plaza"
-          loading="lazy" width="640" height="400" style="width:100%; height:100%; object-fit:cover; display:block;"
-          onerror="this.parentElement.style.background='var(--panel)'; this.style.display='none';">
+          id="gmapStatic"
+          src="https://maps.googleapis.com/maps/api/staticmap?center=43.842681,-79.386991&zoom=16&size=640x400&scale=2&maptype=roadmap&markers=color:red%7C43.842681,-79.386991&key=YOUR_GOOGLE_MAPS_API_KEY"
+          alt="Google Map showing KHUTTZZ x OutKasts Barbershop at 505 Hwy 7 Unit B60, Thornhill, ON"
+          loading="lazy" width="640" height="400"
+          style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;"
+          onerror="this.remove();">
       </a>
       <div class="map-details">
         <div class="addr">505 Hwy 7 Unit B60</div>
@@ -884,12 +914,13 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
       <div class="dot" data-step-dot="2"></div>
       <div class="dot" data-step-dot="3"></div>
       <div class="dot" data-step-dot="4"></div>
+      <div class="dot" data-step-dot="5"></div>
     </div>
     <div class="book-body">
 
       <!-- Step 1: Service -->
       <div class="book-panel active" data-panel="1">
-        <div class="book-eyebrow mono">Step 1 of 4</div>
+        <div class="book-eyebrow mono">Step 1 of 5</div>
         <div class="book-title">Pick a service</div>
         <div class="book-options" id="serviceOptions">
           <button type="button" class="book-option" data-value="Haircut"><div class="name">Haircut</div><div class="sub">30–45 min</div></button>
@@ -902,7 +933,7 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
 
       <!-- Step 2: Barber -->
       <div class="book-panel" data-panel="2">
-        <div class="book-eyebrow mono">Step 2 of 4</div>
+        <div class="book-eyebrow mono">Step 2 of 5</div>
         <div class="book-title">Pick your barber</div>
         <div class="book-options barber-grid" id="barberOptions">
           <button type="button" class="book-option barber-card" data-value="No preference (first available)">
@@ -929,7 +960,7 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
 
       <!-- Step 3: Date & Time -->
       <div class="book-panel" data-panel="3">
-        <div class="book-eyebrow mono">Step 3 of 4</div>
+        <div class="book-eyebrow mono">Step 3 of 5</div>
         <div class="book-title">Pick a date & time</div>
         <div class="book-field">
           <label for="bookDate">Date</label>
@@ -941,11 +972,35 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
         </div>
       </div>
 
-      <!-- Step 4: Confirmation -->
+      <!-- Step 4: Your Info -->
       <div class="book-panel" data-panel="4">
-        <div class="book-eyebrow mono">Step 4 of 4</div>
+        <div class="book-eyebrow mono">Step 4 of 5</div>
+        <div class="book-title">Your details</div>
+        <div class="book-field">
+          <label for="bookName">Full name *</label>
+          <input type="text" id="bookName" autocomplete="name" placeholder="e.g. Alex Chen">
+        </div>
+        <div class="book-field">
+          <label for="bookPhone">Phone number *</label>
+          <input type="tel" id="bookPhone" autocomplete="tel" placeholder="e.g. (905) 555-0123" inputmode="tel">
+        </div>
+        <div class="book-field">
+          <label for="bookEmail">Email <span style="text-transform:none; letter-spacing:0;">(optional)</span></label>
+          <input type="email" id="bookEmail" autocomplete="email" placeholder="e.g. alex@email.com">
+        </div>
+        <div class="book-field" style="margin-bottom:0;">
+          <label for="bookNotes">Notes for your barber <span style="text-transform:none; letter-spacing:0;">(optional)</span></label>
+          <input type="text" id="bookNotes" placeholder="e.g. skin fade, keep the top longer">
+        </div>
+      </div>
+
+      <!-- Step 5: Confirmation -->
+      <div class="book-panel" data-panel="5">
+        <div class="book-eyebrow mono">Step 5 of 5</div>
         <div class="book-title">Confirm your details</div>
         <div class="book-summary" id="bookSummary">
+          <div class="row"><span>Name</span><span id="sumName">—</span></div>
+          <div class="row"><span>Phone</span><span id="sumPhone">—</span></div>
           <div class="row"><span>Service</span><span id="sumService">—</span></div>
           <div class="row"><span>Barber</span><span id="sumBarber">—</span></div>
           <div class="row"><span>Date</span><span id="sumDate">—</span></div>
@@ -975,7 +1030,11 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
   var dateInput = document.getElementById('bookDate');
   var timeGrid = document.getElementById('timeGrid');
 
-  var state = { step: 1, service: null, barber: null, date: null, time: null };
+  var state = { step: 1, service: null, barber: null, date: null, time: null, name: '', phone: '', email: '', notes: '' };
+  var nameInput = document.getElementById('bookName');
+  var phoneInput = document.getElementById('bookPhone');
+  var emailInput = document.getElementById('bookEmail');
+  var notesInput = document.getElementById('bookNotes');
   var hoursMap = { 0:[11,17], 1:[11,19], 2:[10,20], 3:[10,20], 4:[10,20], 5:[10,20], 6:[11,19] };
 
   var PRICING = {
@@ -1064,17 +1123,25 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
     });
   }
 
+  function resetForm(){
+    state.service = null; state.barber = null; state.time = null;
+    state.name = ''; state.phone = ''; state.email = ''; state.notes = '';
+    document.querySelectorAll('#serviceOptions .book-option, #barberOptions .book-option').forEach(function(el){ el.classList.remove('selected'); });
+    nameInput.value = ''; phoneInput.value = ''; emailInput.value = ''; notesInput.value = '';
+    updateBarberPriceNote();
+  }
+
   function openModal(){
     overlay.classList.add('open');
     document.body.style.overflow = 'hidden';
+    resetForm();
     if(!dateInput.value){
       dateInput.min = todayISO();
       dateInput.value = todayISO();
     }
     state.date = dateInput.value;
-    state.time = null;
     buildSlots(dateInput.value);
-    updateNextState();
+    goToStep(1);
   }
   function closeModal(){
     overlay.classList.remove('open');
@@ -1111,16 +1178,27 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
     updateNextState();
   });
 
+  [ [nameInput,'name'], [phoneInput,'phone'], [emailInput,'email'], [notesInput,'notes'] ].forEach(function(pair){
+    var el = pair[0], key = pair[1];
+    el.addEventListener('input', function(){
+      state[key] = el.value.trim();
+      updateNextState();
+    });
+  });
+
   function updateNextState(){
     var ok = false;
     if(state.step === 1) ok = !!state.service;
     if(state.step === 2) ok = !!state.barber;
     if(state.step === 3) ok = !!state.date && !!state.time;
-    if(state.step === 4) ok = true;
+    if(state.step === 4) ok = state.name.length > 1 && state.phone.replace(/\D/g,'').length >= 10;
+    if(state.step === 5) ok = true;
     nextBtn.disabled = !ok;
   }
 
   function renderSummary(){
+    document.getElementById('sumName').textContent = state.name || '—';
+    document.getElementById('sumPhone').textContent = state.phone || '—';
     document.getElementById('sumService').textContent = state.service || '—';
     document.getElementById('sumBarber').textContent = state.barber || '—';
     var d = state.date ? new Date(state.date + 'T00:00:00').toLocaleDateString('en-CA', {weekday:'short', month:'short', day:'numeric'}) : '—';
@@ -1139,8 +1217,8 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
       dot.classList.toggle('done', i < n);
     });
     backBtn.disabled = n === 1;
-    nextBtn.textContent = n === 4 ? 'Call to Confirm' : 'Next';
-    if(n === 4) renderSummary();
+    nextBtn.textContent = n === 5 ? 'Call to Confirm' : 'Next';
+    if(n === 5) renderSummary();
     if(n === 2) updateBarberPriceNote();
     updateNextState();
   }
@@ -1150,10 +1228,9 @@ footer{ background:var(--ink); border-top:1px solid var(--line); padding:64px 0 
   });
 
   nextBtn.addEventListener('click', function(){
-    if(state.step < 4){
+    if(state.step < 5){
       goToStep(state.step + 1);
     } else {
-      var msg = 'Hi! I would like to book: ' + state.service + ' with ' + state.barber + ' on ' + state.date + ' at ' + state.time + '.';
       window.location.href = 'tel:+19057716221';
     }
   });
